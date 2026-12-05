@@ -1,0 +1,265 @@
+{
+ "questions": 16,
+ "k": 5,
+ "hit_at_1": 0.75,
+ "hit_at_k": 1.0,
+ "median_ms": 146,
+ "rows": [
+  {
+   "q": "Berapa saldo maksimal uang elektronik yang belum registrasi?",
+   "expect": [
+    [
+     "PBI 20/6/2018",
+     "45"
+    ]
+   ],
+   "rank": 1,
+   "top": [
+    "PBI 20/6/2018 Pasal 45",
+    "PBI 20/6/2018 Pasal 3",
+    "PBI 20/6/2018 Pasal 46"
+   ],
+   "ms": 208
+  },
+  {
+   "q": "Berapa batas transaksi e-wallet dalam sebulan?",
+   "expect": [
+    [
+     "PBI 20/6/2018",
+     "45"
+    ]
+   ],
+   "rank": 1,
+   "top": [
+    "PBI 20/6/2018 Pasal 45",
+    "PBI 20/6/2018 Pasal 37",
+    "PBI 20/6/2018 Pasal 44"
+   ],
+   "ms": 156
+  },
+  {
+   "q": "Berapa modal disetor minimum untuk mendirikan perusahaan pinjol?",
+   "expect": [
+    [
+     "POJK 10/2022",
+     "4"
+    ]
+   ],
+   "rank": 1,
+   "top": [
+    "POJK 10/2022 Pasal 4",
+    "PBI 23/7/2021 Pasal 26",
+    "PBI 20/6/2018 Pasal 9"
+   ],
+   "ms": 148
+  },
+  {
+   "q": "Berapa batas maksimum pinjaman untuk satu peminjam di pinjaman online?",
+   "expect": [
+    [
+     "POJK 10/2022",
+     "26"
+    ]
+   ],
+   "rank": 1,
+   "top": [
+    "POJK 10/2022 Pasal 26",
+    "POJK 10/2022 Pasal 29",
+    "POJK 10/2022 Pasal 36"
+   ],
+   "ms": 142
+  },
+  {
+   "q": "Berapa ekuitas minimum yang wajib dimiliki penyelenggara pendanaan bersama?",
+   "expect": [
+    [
+     "POJK 10/2022",
+     "50"
+    ]
+   ],
+   "rank": 2,
+   "top": [
+    "POJK 10/2022 Pasal 72",
+    "POJK 10/2022 Pasal 50",
+    "POJK 10/2022 Pasal 10"
+   ],
+   "ms": 154
+  },
+  {
+   "q": "Jam berapa debt collector boleh menagih?",
+   "expect": [
+    [
+     "POJK 22/2023",
+     "62"
+    ]
+   ],
+   "rank": 2,
+   "top": [
+    "POJK 22/2023 Pasal 69",
+    "POJK 22/2023 Pasal 62",
+    "PBI 23/7/2021 Pasal 7"
+   ],
+   "ms": 28
+  },
+  {
+   "q": "Apakah penagihan utang boleh memakai ancaman atau kekerasan?",
+   "expect": [
+    [
+     "POJK 22/2023",
+     "62"
+    ]
+   ],
+   "rank": 1,
+   "top": [
+    "POJK 22/2023 Pasal 62",
+    "POJK 22/2023 Pasal 60",
+    "POJK 10/2022 Pasal 102"
+   ],
+   "ms": 104
+  },
+  {
+   "q": "Berapa lama lembaga keuangan harus menyelesaikan pengaduan lisan?",
+   "expect": [
+    [
+     "POJK 22/2023",
+     "74"
+    ]
+   ],
+   "rank": 3,
+   "top": [
+    "POJK 22/2023 Pasal 78",
+    "POJK 22/2023 Pasal 75",
+    "POJK 22/2023 Pasal 74"
+   ],
+   "ms": 135
+  },
+  {
+   "q": "Berapa hari kerja batas penyelesaian pengaduan tertulis konsumen?",
+   "expect": [
+    [
+     "POJK 22/2023",
+     "75"
+    ]
+   ],
+   "rank": 1,
+   "top": [
+    "POJK 22/2023 Pasal 75",
+    "POJK 22/2023 Pasal 96",
+    "POJK 22/2023 Pasal 74"
+   ],
+   "ms": 129
+  },
+  {
+   "q": "Apakah lembaga jasa keuangan wajib menjaga kerahasiaan data pribadi konsumen?",
+   "expect": [
+    [
+     "POJK 22/2023",
+     "19"
+    ]
+   ],
+   "rank": 1,
+   "top": [
+    "POJK 22/2023 Pasal 19",
+    "POJK 3/2024 Pasal 38",
+    "POJK 10/2022 Pasal 44"
+   ],
+   "ms": 146
+  },
+  {
+   "q": "Bolehkah penyelenggara sistem pembayaran memberikan data konsumen ke pihak lain?",
+   "expect": [
+    [
+     "PBI 22/20/2020",
+     "33"
+    ]
+   ],
+   "rank": 1,
+   "top": [
+    "PBI 22/20/2020 Pasal 33",
+    "PBI 23/7/2021 Pasal 159",
+    "PBI 23/7/2021 Pasal 7"
+   ],
+   "ms": 142
+  },
+  {
+   "q": "Apakah QRIS termasuk standar nasional sistem pembayaran?",
+   "expect": [
+    [
+     "PBI 23/11/2021",
+     "21"
+    ]
+   ],
+   "rank": 1,
+   "top": [
+    "PBI 23/11/2021 Pasal 21",
+    "PBI 23/11/2021 Pasal 22",
+    "PBI 23/11/2021 Pasal 3"
+   ],
+   "ms": 84
+  },
+  {
+   "q": "Apa yang dimaksud dengan regulatory sandbox di OJK?",
+   "expect": [
+    [
+     "POJK 3/2024",
+     "1"
+    ]
+   ],
+   "rank": 2,
+   "top": [
+    "PBI 23/7/2021 Pasal 174",
+    "POJK 3/2024 Pasal 1",
+    "POJK 3/2024 Pasal 7"
+   ],
+   "ms": 159
+  },
+  {
+   "q": "Apa itu penyelenggara agregasi jasa keuangan?",
+   "expect": [
+    [
+     "POJK 4/2025",
+     "1"
+    ]
+   ],
+   "rank": 1,
+   "top": [
+    "POJK 4/2025 Pasal 1",
+    "POJK 4/2025 Pasal 29",
+    "POJK 4/2025 Pasal 3"
+   ],
+   "ms": 148
+  },
+  {
+   "q": "Berapa modal disetor minimum penerbit uang elektronik?",
+   "expect": [
+    [
+     "PBI 20/6/2018",
+     "9"
+    ]
+   ],
+   "rank": 1,
+   "top": [
+    "PBI 20/6/2018 Pasal 9",
+    "PBI 20/6/2018 Pasal 8",
+    "PBI 20/6/2018 Pasal 61"
+   ],
+   "ms": 126
+  },
+  {
+   "q": "Berapa persen batas pendanaan oleh satu pemberi dana dan afiliasinya?",
+   "expect": [
+    [
+     "POJK 10/2022",
+     "26"
+    ]
+   ],
+   "rank": 1,
+   "top": [
+    "POJK 10/2022 Pasal 26",
+    "POJK 10/2022 Pasal 26",
+    "POJK 10/2022 Pasal 111"
+   ],
+   "ms": 150
+  }
+ ]
+}

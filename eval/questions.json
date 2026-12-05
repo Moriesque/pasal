@@ -1,0 +1,18 @@
+[
+  {"q": "Berapa saldo maksimal uang elektronik yang belum registrasi?", "expect": [["PBI 20/6/2018", "45"]]},
+  {"q": "Berapa batas transaksi e-wallet dalam sebulan?", "expect": [["PBI 20/6/2018", "45"]]},
+  {"q": "Berapa modal disetor minimum untuk mendirikan perusahaan pinjol?", "expect": [["POJK 10/2022", "4"]]},
+  {"q": "Berapa batas maksimum pinjaman untuk satu peminjam di pinjaman online?", "expect": [["POJK 10/2022", "26"]]},
+  {"q": "Berapa ekuitas minimum yang wajib dimiliki penyelenggara pendanaan bersama?", "expect": [["POJK 10/2022", "50"]]},
+  {"q": "Jam berapa debt collector boleh menagih?", "expect": [["POJK 22/2023", "62"]]},
+  {"q": "Apakah penagihan utang boleh memakai ancaman atau kekerasan?", "expect": [["POJK 22/2023", "62"]]},
+  {"q": "Berapa lama lembaga keuangan harus menyelesaikan pengaduan lisan?", "expect": [["POJK 22/2023", "74"]]},
+  {"q": "Berapa hari kerja batas penyelesaian pengaduan tertulis konsumen?", "expect": [["POJK 22/2023", "75"]]},
+  {"q": "Apakah lembaga jasa keuangan wajib menjaga kerahasiaan data pribadi konsumen?", "expect": [["POJK 22/2023", "19"]]},
+  {"q": "Bolehkah penyelenggara sistem pembayaran memberikan data konsumen ke pihak lain?", "expect": [["PBI 22/20/2020", "33"]]},
+  {"q": "Apakah QRIS termasuk standar nasional sistem pembayaran?", "expect": [["PBI 23/11/2021", "21"]]},
+  {"q": "Apa yang dimaksud dengan regulatory sandbox di OJK?", "expect": [["POJK 3/2024", "1"]]},
+  {"q": "Apa itu penyelenggara agregasi jasa keuangan?", "expect": [["POJK 4/2025", "1"]]},
+  {"q": "Berapa modal disetor minimum penerbit uang elektronik?", "expect": [["PBI 20/6/2018", "9"]]},
+  {"q": "Berapa persen batas pendanaan oleh satu pemberi dana dan afiliasinya?", "expect": [["POJK 10/2022", "26"]]}
+]
