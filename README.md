@@ -9,7 +9,7 @@ Live: https://marvin-sachio-portfolio.vercel.app/pasal
 ```
 question ──► expand everyday words ──► BM25 over Indonesian full-text search (Postgres) ──► top 5 articles
                                                                                      │
-                                         (with ANTHROPIC_API_KEY) model writes JSON ◄┘
+                                         (with AI_API_KEY) model writes JSON ◄┘
                                          paragraphs + cited article ids
                                                      │
                                          code keeps only citations to articles it sent;
@@ -41,6 +41,6 @@ DATABASE_URL=... uvicorn app.main:app --reload
 pytest
 ```
 
-Environment: `DATABASE_URL`, `IP_HASH_SALT`, `CORS_ORIGINS`, optional `ANTHROPIC_API_KEY` (turns on written answers), `LLM_MODEL`, `LIMIT_PER_HOUR`, `LIMIT_PER_DAY`, `GLOBAL_LIMIT_PER_DAY`.
+Environment: `DATABASE_URL`, `IP_HASH_SALT`, `CORS_ORIGINS`, optional `AI_API_KEY` (turns on written answers), `AI_BASE_URL` (default `https://router.bynara.id`), `AI_MODEL` (default `claude-haiku-5.5`), `AI_EFFORT` (default `low`), `LIMIT_PER_HOUR`, `LIMIT_PER_DAY`, `GLOBAL_LIMIT_PER_DAY`.
 
 Not legal advice. Pasal shows what the text of a regulation says; it does not know about later amendments that are not in its corpus.

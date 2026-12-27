@@ -1,4 +1,4 @@
-"""LLM_PROVIDER wins when set; otherwise ANTHROPIC_API_KEY decides. Without a key Pasal still searches
+"""AI_API_KEY decides. Without a key Pasal still searches
 and shows the matching articles; with a key it also writes a cited answer."""
 import os
 from functools import cache
@@ -7,7 +7,7 @@ from .base import Answerer, Draft, ProviderUnavailable
 
 
 def provider_name() -> str:
-    return os.getenv("LLM_PROVIDER") or ("anthropic" if os.getenv("ANTHROPIC_API_KEY") else "none")
+    return "anthropic" if os.getenv("AI_API_KEY") else "none"
 
 
 def mode() -> str:
@@ -16,13 +16,10 @@ def mode() -> str:
 
 @cache
 def get_answerer() -> Answerer | None:
-    name = provider_name()
-    if name == "anthropic":
-        from .anthropic_provider import AnthropicAnswerer
-        return AnthropicAnswerer()
-    if name == "none":
+    if provider_name() == "none":
         return None
-    raise ProviderUnavailable(f"LLM_PROVIDER tidak dikenal: {name}")
+    from .anthropic_provider import AnthropicAnswerer
+    return AnthropicAnswerer()
 
 
 def verify(draft: Draft, allowed: set[int]) -> Draft:
